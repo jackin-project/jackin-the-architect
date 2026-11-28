@@ -20,3 +20,6 @@ name = "Verify test"
 task = "test"
 tools = ["gitleaks", "hadolint", "prek"]
 timeout_minutes = 10
+
+[[lint]]
+kind = "generated-check"

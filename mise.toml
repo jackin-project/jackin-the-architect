@@ -9,6 +9,7 @@ hadolint = "2.15.1"
 prek = "0.5.10"
 python = "3.15.2"
 uv = "0.13.7"
+rust = "1.100.0"
 "github:tailrocks/velnor-new" = { version = "tools-v0.1.116", asset_pattern = "velnor-gen-x86_64-unknown-linux-musl.tar.gz", os = ["linux/x64"] }
 "cargo:https://github.com/tailrocks/velnor-new" = { version = "rev:5e3c38d6eca734106e0f2b0e677f9191be26c012", crate = "velnor-gen", os = ["macos"] }
 
