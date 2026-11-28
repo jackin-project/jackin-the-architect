@@ -1,0 +1,25 @@
+default_branch = "main"
+runner = "ubuntu-26.04-scale-set"
+fork_runner = "ubuntu-26.04"
+
+[[lint]]
+kind = "jactionlint"
+config = ".github/jactionlint.yaml"
+
+[[lint]]
+kind = "mise-task"
+id = "jackin-pins"
+name = "Verify jackin-pins"
+task = "check:jackin-pins"
+timeout_minutes = 5
+
+[[lint]]
+kind = "mise-task"
+id = "test"
+name = "Verify test"
+task = "test"
+tools = ["gitleaks", "hadolint", "prek"]
+timeout_minutes = 10
+
+[[lint]]
+kind = "generated-check"
