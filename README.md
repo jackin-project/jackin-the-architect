@@ -139,7 +139,7 @@ The gate needs a gateway VM with enough memory and disk for a debug build of jac
 
 `mise run test` runs `prek run --all-files`: gitleaks, hadolint, and the pin check.
 
-`velnor-actions` generates `.github/` and `config/fleet/` from `.velnor/config.toml`. Do not edit them by hand.
+`velnor-gen` generates `.github/workflows/ci.yml` and `.velnor/rust-metadata.json` from `.velnor/rust-ci.toml`. Do not edit them by hand.
 
 ## License
 

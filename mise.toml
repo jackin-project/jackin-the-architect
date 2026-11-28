@@ -2,13 +2,15 @@
 # SPDX-License-Identifier: Apache-2.0
 
 [tools]
-jactionlint = "2.4.0"
+jactionlint = "2.6.0"
+shellcheck = "0.11.0"
 gitleaks = "8.30.1"
 hadolint = "2.15.1"
 prek = "0.5.10"
 python = "3.15.2"
 uv = "0.13.7"
-"pipx:reuse" = { version = "6.3.0", extras = "charset-normalizer", depends = ["python"] }
+"github:tailrocks/velnor-new" = { version = "tools-v0.1.116", asset_pattern = "velnor-gen-*-unknown-linux-musl.tar.gz", os = ["linux"] }
+"cargo:https://github.com/tailrocks/velnor-new" = { version = "rev:5e3c38d6eca734106e0f2b0e677f9191be26c012", crate = "velnor-gen", os = ["macos"] }
 
 [settings]
 lockfile = true
